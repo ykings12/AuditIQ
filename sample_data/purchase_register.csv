@@ -1,0 +1,10 @@
+supplier,invoice_number,invoice_date,gross_total
+Sharma Traders,INV-101,2026-11-02,6800.00
+Sharma Traders,INV-104,2026-11-04,12500.00
+Kaveri Tools,KT-309,2026-11-05,4830.00
+Kaveri Tools,KT-309,2026-11-05,4830.00
+Riverbend Stationery,RS-033,2026-11-06,1890.00
+Nandi Services,NS-018,2026-11-08,3600.00
+Aster Engineering,AE/104-A,2026-11-12,12000.00
+Aster Engineering,AE-104A,2026-11-12,12000.00
+Aster Engineering,AE-104B,2026-11-12,12000.00

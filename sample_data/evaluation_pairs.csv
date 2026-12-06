@@ -1,0 +1,15 @@
+case,supplier_left,reference_left,date_left,amount_left,supplier_right,reference_right,date_right,amount_right,duplicate
+Exact repeated booking,Banyan Office,BY-206,2026-09-15,9000,Banyan Office,BY-206,2026-09-15,9000,yes
+Invoice reference reformatted,Aster Engineering,AE/104-A,2026-09-15,12000,Aster Engineering,AE-104A,2026-09-15,12000,yes
+Genuine adjacent suffix,Aster Engineering,AE/104-A,2026-09-15,12000,Aster Engineering,AE-104B,2026-09-15,12000,no
+Reference changed by one separator,Teak Packaging,TP/409C,2026-09-15,6550,Teak Packaging,TP-409C,2026-09-16,6550,yes
+"Genuine next reference, same amount",Teak Packaging,TP-409C,2026-09-15,6550,Teak Packaging,TP-410C,2026-09-15,6550,no
+Two digits transposed,Lotus Pumps,LP-2716,2026-09-15,28000,Lotus Pumps,LP-2761,2026-09-15,28000,yes
+One zero inserted,Cedar Electrical,CE-528A,2026-09-15,2180,Cedar Electrical,CE-0528A,2026-09-16,2180,yes
+"Unrelated reference, repeated amount",Cedar Electrical,CE-528A,2026-09-15,2180,Cedar Electrical,CB-2985,2026-09-15,2180,no
+Both reference and amount differ,Juniper Hardware,JH-771,2026-09-15,10000,Juniper Hardware,JH-772,2026-09-17,12500,no
+Same reference at another supplier,Flax Spares,FS-290,2026-09-15,9000,Morning Star Parts,FS-290,2026-09-15,9000,no
+Independent invoices with colliding normalised references,Peepal Services,P/8902,2026-09-15,15000,Peepal Services,P-8902,2026-09-15,15000,no
+Repeated invoice outside candidate window,Ash Systems,AS-8912,2026-09-15,3300,Ash Systems,AS8912,2026-09-25,3300,yes
+One letter miscoded; amounts and dates agree,Sandal Motors,SM812K,2026-09-15,7800,Sandal Motors,SM812X,2026-09-15,7800,yes
+Similar recurring charges,Elm Supplies,ES/031A,2026-09-15,1800,Elm Supplies,ES/032A,2026-09-19,1800,no

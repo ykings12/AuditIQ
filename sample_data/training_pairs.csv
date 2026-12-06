@@ -1,0 +1,145 @@
+case,supplier_left,reference_left,date_left,amount_left,supplier_right,reference_right,date_right,amount_right,duplicate
+Punctuation variant,Training Supplier AX,AX/3027-J,2026-09-15,3500,Training Supplier AX,AX-3027J,2026-09-15,3500,yes
+Formatting plus date difference,Training Supplier AX,AX-3027-K,2026-09-15,3500,Training Supplier AX,AX3027/K,2026-09-17,3500,yes
+Adjacent digits reversed,Training Supplier AX,AX-3027-H,2026-09-15,3500,Training Supplier AX,AX-3072-H,2026-09-15,3500,yes
+Extra leading digit,Training Supplier AX,AX-3027-G,2026-09-15,3500,Training Supplier AX,AX-03027-G,2026-09-16,3500,yes
+Formatting plus minor amount difference,Training Supplier AX,AX/3027,2026-09-15,3500,Training Supplier AX,AX3027,2026-09-16,3512,yes
+Successive invoice number,Training Supplier AX,AX-3027-T,2026-09-15,3500,Training Supplier AX,AX-3028-T,2026-09-15,3500,no
+Different suffix,Training Supplier AX,AX-3027-A,2026-09-15,3500,Training Supplier AX,AX-3027-B,2026-09-15,3500,no
+Different series,Training Supplier AX,AX-3027,2026-09-15,3500,Training Supplier AX,AP-3027,2026-09-15,3500,no
+Similar reference and different amount,Training Supplier AX,AX-3027,2026-09-15,3500,Training Supplier AX,AX-3028,2026-09-15,4202,no
+Unrelated references,Training Supplier AX,AX-3027,2026-09-15,3500,Training Supplier AX,WJ/09/3041,2026-09-20,3500,no
+Extra digit with different amount,Training Supplier AX,AX-3027,2026-09-15,3500,Training Supplier AX,AX-03027,2026-09-15,10500,no
+Similar invoice at a later date,Training Supplier AX,AX-3027-L,2026-09-15,3500,Training Supplier AX,AX-3027-M,2026-09-19,3500,no
+Punctuation variant,Training Supplier MV,MV/3038-J,2026-09-15,4000,Training Supplier MV,MV-3038J,2026-09-15,4000,yes
+Formatting plus date difference,Training Supplier MV,MV-3038-K,2026-09-15,4000,Training Supplier MV,MV3038/K,2026-09-17,4000,yes
+Adjacent digits reversed,Training Supplier MV,MV-3038-H,2026-09-15,4000,Training Supplier MV,MV-3083-H,2026-09-15,4000,yes
+Extra leading digit,Training Supplier MV,MV-3038-G,2026-09-15,4000,Training Supplier MV,MV-03038-G,2026-09-16,4000,yes
+Formatting plus minor amount difference,Training Supplier MV,MV/3038,2026-09-15,4000,Training Supplier MV,MV3038,2026-09-16,4012,yes
+Successive invoice number,Training Supplier MV,MV-3038-T,2026-09-15,4000,Training Supplier MV,MV-3039-T,2026-09-15,4000,no
+Different suffix,Training Supplier MV,MV-3038-A,2026-09-15,4000,Training Supplier MV,MV-3038-B,2026-09-15,4000,no
+Different series,Training Supplier MV,MV-3038,2026-09-15,4000,Training Supplier MV,AP-3038,2026-09-15,4000,no
+Similar reference and different amount,Training Supplier MV,MV-3038,2026-09-15,4000,Training Supplier MV,MV-3039,2026-09-15,4702,no
+Unrelated references,Training Supplier MV,MV-3038,2026-09-15,4000,Training Supplier MV,WJ/09/3052,2026-09-20,4000,no
+Extra digit with different amount,Training Supplier MV,MV-3038,2026-09-15,4000,Training Supplier MV,MV-03038,2026-09-15,12000,no
+Similar invoice at a later date,Training Supplier MV,MV-3038-L,2026-09-15,4000,Training Supplier MV,MV-3038-M,2026-09-19,4000,no
+Punctuation variant,Training Supplier QF,QF/3049-J,2026-09-15,4500,Training Supplier QF,QF-3049J,2026-09-15,4500,yes
+Formatting plus date difference,Training Supplier QF,QF-3049-K,2026-09-15,4500,Training Supplier QF,QF3049/K,2026-09-17,4500,yes
+Adjacent digits reversed,Training Supplier QF,QF-3049-H,2026-09-15,4500,Training Supplier QF,QF-3094-H,2026-09-15,4500,yes
+Extra leading digit,Training Supplier QF,QF-3049-G,2026-09-15,4500,Training Supplier QF,QF-03049-G,2026-09-16,4500,yes
+Formatting plus minor amount difference,Training Supplier QF,QF/3049,2026-09-15,4500,Training Supplier QF,QF3049,2026-09-16,4512,yes
+Successive invoice number,Training Supplier QF,QF-3049-T,2026-09-15,4500,Training Supplier QF,QF-3050-T,2026-09-15,4500,no
+Different suffix,Training Supplier QF,QF-3049-A,2026-09-15,4500,Training Supplier QF,QF-3049-B,2026-09-15,4500,no
+Different series,Training Supplier QF,QF-3049,2026-09-15,4500,Training Supplier QF,AP-3049,2026-09-15,4500,no
+Similar reference and different amount,Training Supplier QF,QF-3049,2026-09-15,4500,Training Supplier QF,QF-3050,2026-09-15,5202,no
+Unrelated references,Training Supplier QF,QF-3049,2026-09-15,4500,Training Supplier QF,WJ/09/3063,2026-09-20,4500,no
+Extra digit with different amount,Training Supplier QF,QF-3049,2026-09-15,4500,Training Supplier QF,QF-03049,2026-09-15,13500,no
+Similar invoice at a later date,Training Supplier QF,QF-3049-L,2026-09-15,4500,Training Supplier QF,QF-3049-M,2026-09-19,4500,no
+Punctuation variant,Training Supplier LA,LA/3060-J,2026-09-15,5000,Training Supplier LA,LA-3060J,2026-09-15,5000,yes
+Formatting plus date difference,Training Supplier LA,LA-3060-K,2026-09-15,5000,Training Supplier LA,LA3060/K,2026-09-17,5000,yes
+Adjacent digits reversed,Training Supplier LA,LA-3060-H,2026-09-15,5000,Training Supplier LA,LA-3006-H,2026-09-15,5000,yes
+Extra leading digit,Training Supplier LA,LA-3060-G,2026-09-15,5000,Training Supplier LA,LA-03060-G,2026-09-16,5000,yes
+Formatting plus minor amount difference,Training Supplier LA,LA/3060,2026-09-15,5000,Training Supplier LA,LA3060,2026-09-16,5012,yes
+Successive invoice number,Training Supplier LA,LA-3060-T,2026-09-15,5000,Training Supplier LA,LA-3061-T,2026-09-15,5000,no
+Different suffix,Training Supplier LA,LA-3060-A,2026-09-15,5000,Training Supplier LA,LA-3060-B,2026-09-15,5000,no
+Different series,Training Supplier LA,LA-3060,2026-09-15,5000,Training Supplier LA,AP-3060,2026-09-15,5000,no
+Similar reference and different amount,Training Supplier LA,LA-3060,2026-09-15,5000,Training Supplier LA,LA-3061,2026-09-15,5702,no
+Unrelated references,Training Supplier LA,LA-3060,2026-09-15,5000,Training Supplier LA,WJ/09/3074,2026-09-20,5000,no
+Extra digit with different amount,Training Supplier LA,LA-3060,2026-09-15,5000,Training Supplier LA,LA-03060,2026-09-15,15000,no
+Similar invoice at a later date,Training Supplier LA,LA-3060-L,2026-09-15,5000,Training Supplier LA,LA-3060-M,2026-09-19,5000,no
+Punctuation variant,Training Supplier JR,JR/3071-J,2026-09-15,5500,Training Supplier JR,JR-3071J,2026-09-15,5500,yes
+Formatting plus date difference,Training Supplier JR,JR-3071-K,2026-09-15,5500,Training Supplier JR,JR3071/K,2026-09-17,5500,yes
+Adjacent digits reversed,Training Supplier JR,JR-3071-H,2026-09-15,5500,Training Supplier JR,JR-3017-H,2026-09-15,5500,yes
+Extra leading digit,Training Supplier JR,JR-3071-G,2026-09-15,5500,Training Supplier JR,JR-03071-G,2026-09-16,5500,yes
+Formatting plus minor amount difference,Training Supplier JR,JR/3071,2026-09-15,5500,Training Supplier JR,JR3071,2026-09-16,5512,yes
+Successive invoice number,Training Supplier JR,JR-3071-T,2026-09-15,5500,Training Supplier JR,JR-3072-T,2026-09-15,5500,no
+Different suffix,Training Supplier JR,JR-3071-A,2026-09-15,5500,Training Supplier JR,JR-3071-B,2026-09-15,5500,no
+Different series,Training Supplier JR,JR-3071,2026-09-15,5500,Training Supplier JR,AP-3071,2026-09-15,5500,no
+Similar reference and different amount,Training Supplier JR,JR-3071,2026-09-15,5500,Training Supplier JR,JR-3072,2026-09-15,6202,no
+Unrelated references,Training Supplier JR,JR-3071,2026-09-15,5500,Training Supplier JR,WJ/09/3085,2026-09-20,5500,no
+Extra digit with different amount,Training Supplier JR,JR-3071,2026-09-15,5500,Training Supplier JR,JR-03071,2026-09-15,16500,no
+Similar invoice at a later date,Training Supplier JR,JR-3071-L,2026-09-15,5500,Training Supplier JR,JR-3071-M,2026-09-19,5500,no
+Punctuation variant,Training Supplier CM,CM/3082-J,2026-09-15,6000,Training Supplier CM,CM-3082J,2026-09-15,6000,yes
+Formatting plus date difference,Training Supplier CM,CM-3082-K,2026-09-15,6000,Training Supplier CM,CM3082/K,2026-09-17,6000,yes
+Adjacent digits reversed,Training Supplier CM,CM-3082-H,2026-09-15,6000,Training Supplier CM,CM-3028-H,2026-09-15,6000,yes
+Extra leading digit,Training Supplier CM,CM-3082-G,2026-09-15,6000,Training Supplier CM,CM-03082-G,2026-09-16,6000,yes
+Formatting plus minor amount difference,Training Supplier CM,CM/3082,2026-09-15,6000,Training Supplier CM,CM3082,2026-09-16,6012,yes
+Successive invoice number,Training Supplier CM,CM-3082-T,2026-09-15,6000,Training Supplier CM,CM-3083-T,2026-09-15,6000,no
+Different suffix,Training Supplier CM,CM-3082-A,2026-09-15,6000,Training Supplier CM,CM-3082-B,2026-09-15,6000,no
+Different series,Training Supplier CM,CM-3082,2026-09-15,6000,Training Supplier CM,AP-3082,2026-09-15,6000,no
+Similar reference and different amount,Training Supplier CM,CM-3082,2026-09-15,6000,Training Supplier CM,CM-3083,2026-09-15,6702,no
+Unrelated references,Training Supplier CM,CM-3082,2026-09-15,6000,Training Supplier CM,WJ/09/3096,2026-09-20,6000,no
+Extra digit with different amount,Training Supplier CM,CM-3082,2026-09-15,6000,Training Supplier CM,CM-03082,2026-09-15,18000,no
+Similar invoice at a later date,Training Supplier CM,CM-3082-L,2026-09-15,6000,Training Supplier CM,CM-3082-M,2026-09-19,6000,no
+Punctuation variant,Training Supplier HT,HT/3093-J,2026-09-15,6500,Training Supplier HT,HT-3093J,2026-09-15,6500,yes
+Formatting plus date difference,Training Supplier HT,HT-3093-K,2026-09-15,6500,Training Supplier HT,HT3093/K,2026-09-17,6500,yes
+Adjacent digits reversed,Training Supplier HT,HT-3093-H,2026-09-15,6500,Training Supplier HT,HT-3039-H,2026-09-15,6500,yes
+Extra leading digit,Training Supplier HT,HT-3093-G,2026-09-15,6500,Training Supplier HT,HT-03093-G,2026-09-16,6500,yes
+Formatting plus minor amount difference,Training Supplier HT,HT/3093,2026-09-15,6500,Training Supplier HT,HT3093,2026-09-16,6512,yes
+Successive invoice number,Training Supplier HT,HT-3093-T,2026-09-15,6500,Training Supplier HT,HT-3094-T,2026-09-15,6500,no
+Different suffix,Training Supplier HT,HT-3093-A,2026-09-15,6500,Training Supplier HT,HT-3093-B,2026-09-15,6500,no
+Different series,Training Supplier HT,HT-3093,2026-09-15,6500,Training Supplier HT,AP-3093,2026-09-15,6500,no
+Similar reference and different amount,Training Supplier HT,HT-3093,2026-09-15,6500,Training Supplier HT,HT-3094,2026-09-15,7202,no
+Unrelated references,Training Supplier HT,HT-3093,2026-09-15,6500,Training Supplier HT,WJ/09/3107,2026-09-20,6500,no
+Extra digit with different amount,Training Supplier HT,HT-3093,2026-09-15,6500,Training Supplier HT,HT-03093,2026-09-15,19500,no
+Similar invoice at a later date,Training Supplier HT,HT-3093-L,2026-09-15,6500,Training Supplier HT,HT-3093-M,2026-09-19,6500,no
+Punctuation variant,Training Supplier UR,UR/3104-J,2026-09-15,7000,Training Supplier UR,UR-3104J,2026-09-15,7000,yes
+Formatting plus date difference,Training Supplier UR,UR-3104-K,2026-09-15,7000,Training Supplier UR,UR3104/K,2026-09-17,7000,yes
+Adjacent digits reversed,Training Supplier UR,UR-3104-H,2026-09-15,7000,Training Supplier UR,UR-3140-H,2026-09-15,7000,yes
+Extra leading digit,Training Supplier UR,UR-3104-G,2026-09-15,7000,Training Supplier UR,UR-03104-G,2026-09-16,7000,yes
+Formatting plus minor amount difference,Training Supplier UR,UR/3104,2026-09-15,7000,Training Supplier UR,UR3104,2026-09-16,7012,yes
+Successive invoice number,Training Supplier UR,UR-3104-T,2026-09-15,7000,Training Supplier UR,UR-3105-T,2026-09-15,7000,no
+Different suffix,Training Supplier UR,UR-3104-A,2026-09-15,7000,Training Supplier UR,UR-3104-B,2026-09-15,7000,no
+Different series,Training Supplier UR,UR-3104,2026-09-15,7000,Training Supplier UR,AP-3104,2026-09-15,7000,no
+Similar reference and different amount,Training Supplier UR,UR-3104,2026-09-15,7000,Training Supplier UR,UR-3105,2026-09-15,7702,no
+Unrelated references,Training Supplier UR,UR-3104,2026-09-15,7000,Training Supplier UR,WJ/09/3118,2026-09-20,7000,no
+Extra digit with different amount,Training Supplier UR,UR-3104,2026-09-15,7000,Training Supplier UR,UR-03104,2026-09-15,21000,no
+Similar invoice at a later date,Training Supplier UR,UR-3104-L,2026-09-15,7000,Training Supplier UR,UR-3104-M,2026-09-19,7000,no
+Punctuation variant,Training Supplier PK,PK/3115-J,2026-09-15,7500,Training Supplier PK,PK-3115J,2026-09-15,7500,yes
+Formatting plus date difference,Training Supplier PK,PK-3115-K,2026-09-15,7500,Training Supplier PK,PK3115/K,2026-09-17,7500,yes
+Adjacent digits reversed,Training Supplier PK,PK-3115-H,2026-09-15,7500,Training Supplier PK,PK-3151-H,2026-09-15,7500,yes
+Extra leading digit,Training Supplier PK,PK-3115-G,2026-09-15,7500,Training Supplier PK,PK-03115-G,2026-09-16,7500,yes
+Formatting plus minor amount difference,Training Supplier PK,PK/3115,2026-09-15,7500,Training Supplier PK,PK3115,2026-09-16,7512,yes
+Successive invoice number,Training Supplier PK,PK-3115-T,2026-09-15,7500,Training Supplier PK,PK-3116-T,2026-09-15,7500,no
+Different suffix,Training Supplier PK,PK-3115-A,2026-09-15,7500,Training Supplier PK,PK-3115-B,2026-09-15,7500,no
+Different series,Training Supplier PK,PK-3115,2026-09-15,7500,Training Supplier PK,AP-3115,2026-09-15,7500,no
+Similar reference and different amount,Training Supplier PK,PK-3115,2026-09-15,7500,Training Supplier PK,PK-3116,2026-09-15,8202,no
+Unrelated references,Training Supplier PK,PK-3115,2026-09-15,7500,Training Supplier PK,WJ/09/3129,2026-09-20,7500,no
+Extra digit with different amount,Training Supplier PK,PK-3115,2026-09-15,7500,Training Supplier PK,PK-03115,2026-09-15,22500,no
+Similar invoice at a later date,Training Supplier PK,PK-3115-L,2026-09-15,7500,Training Supplier PK,PK-3115-M,2026-09-19,7500,no
+Punctuation variant,Training Supplier XM,XM/3126-J,2026-09-15,8000,Training Supplier XM,XM-3126J,2026-09-15,8000,yes
+Formatting plus date difference,Training Supplier XM,XM-3126-K,2026-09-15,8000,Training Supplier XM,XM3126/K,2026-09-17,8000,yes
+Adjacent digits reversed,Training Supplier XM,XM-3126-H,2026-09-15,8000,Training Supplier XM,XM-3162-H,2026-09-15,8000,yes
+Extra leading digit,Training Supplier XM,XM-3126-G,2026-09-15,8000,Training Supplier XM,XM-03126-G,2026-09-16,8000,yes
+Formatting plus minor amount difference,Training Supplier XM,XM/3126,2026-09-15,8000,Training Supplier XM,XM3126,2026-09-16,8012,yes
+Successive invoice number,Training Supplier XM,XM-3126-T,2026-09-15,8000,Training Supplier XM,XM-3127-T,2026-09-15,8000,no
+Different suffix,Training Supplier XM,XM-3126-A,2026-09-15,8000,Training Supplier XM,XM-3126-B,2026-09-15,8000,no
+Different series,Training Supplier XM,XM-3126,2026-09-15,8000,Training Supplier XM,AP-3126,2026-09-15,8000,no
+Similar reference and different amount,Training Supplier XM,XM-3126,2026-09-15,8000,Training Supplier XM,XM-3127,2026-09-15,8702,no
+Unrelated references,Training Supplier XM,XM-3126,2026-09-15,8000,Training Supplier XM,WJ/09/3140,2026-09-20,8000,no
+Extra digit with different amount,Training Supplier XM,XM-3126,2026-09-15,8000,Training Supplier XM,XM-03126,2026-09-15,24000,no
+Similar invoice at a later date,Training Supplier XM,XM-3126-L,2026-09-15,8000,Training Supplier XM,XM-3126-M,2026-09-19,8000,no
+Punctuation variant,Training Supplier YL,YL/3137-J,2026-09-15,8500,Training Supplier YL,YL-3137J,2026-09-15,8500,yes
+Formatting plus date difference,Training Supplier YL,YL-3137-K,2026-09-15,8500,Training Supplier YL,YL3137/K,2026-09-17,8500,yes
+Adjacent digits reversed,Training Supplier YL,YL-3137-H,2026-09-15,8500,Training Supplier YL,YL-3173-H,2026-09-15,8500,yes
+Extra leading digit,Training Supplier YL,YL-3137-G,2026-09-15,8500,Training Supplier YL,YL-03137-G,2026-09-16,8500,yes
+Formatting plus minor amount difference,Training Supplier YL,YL/3137,2026-09-15,8500,Training Supplier YL,YL3137,2026-09-16,8512,yes
+Successive invoice number,Training Supplier YL,YL-3137-T,2026-09-15,8500,Training Supplier YL,YL-3138-T,2026-09-15,8500,no
+Different suffix,Training Supplier YL,YL-3137-A,2026-09-15,8500,Training Supplier YL,YL-3137-B,2026-09-15,8500,no
+Different series,Training Supplier YL,YL-3137,2026-09-15,8500,Training Supplier YL,AP-3137,2026-09-15,8500,no
+Similar reference and different amount,Training Supplier YL,YL-3137,2026-09-15,8500,Training Supplier YL,YL-3138,2026-09-15,9202,no
+Unrelated references,Training Supplier YL,YL-3137,2026-09-15,8500,Training Supplier YL,WJ/09/3151,2026-09-20,8500,no
+Extra digit with different amount,Training Supplier YL,YL-3137,2026-09-15,8500,Training Supplier YL,YL-03137,2026-09-15,25500,no
+Similar invoice at a later date,Training Supplier YL,YL-3137-L,2026-09-15,8500,Training Supplier YL,YL-3137-M,2026-09-19,8500,no
+Punctuation variant,Training Supplier YT,YT/3148-J,2026-09-15,9000,Training Supplier YT,YT-3148J,2026-09-15,9000,yes
+Formatting plus date difference,Training Supplier YT,YT-3148-K,2026-09-15,9000,Training Supplier YT,YT3148/K,2026-09-17,9000,yes
+Adjacent digits reversed,Training Supplier YT,YT-3148-H,2026-09-15,9000,Training Supplier YT,YT-3184-H,2026-09-15,9000,yes
+Extra leading digit,Training Supplier YT,YT-3148-G,2026-09-15,9000,Training Supplier YT,YT-03148-G,2026-09-16,9000,yes
+Formatting plus minor amount difference,Training Supplier YT,YT/3148,2026-09-15,9000,Training Supplier YT,YT3148,2026-09-16,9012,yes
+Successive invoice number,Training Supplier YT,YT-3148-T,2026-09-15,9000,Training Supplier YT,YT-3149-T,2026-09-15,9000,no
+Different suffix,Training Supplier YT,YT-3148-A,2026-09-15,9000,Training Supplier YT,YT-3148-B,2026-09-15,9000,no
+Different series,Training Supplier YT,YT-3148,2026-09-15,9000,Training Supplier YT,AP-3148,2026-09-15,9000,no
+Similar reference and different amount,Training Supplier YT,YT-3148,2026-09-15,9000,Training Supplier YT,YT-3149,2026-09-15,9702,no
+Unrelated references,Training Supplier YT,YT-3148,2026-09-15,9000,Training Supplier YT,WJ/09/3162,2026-09-20,9000,no
+Extra digit with different amount,Training Supplier YT,YT-3148,2026-09-15,9000,Training Supplier YT,YT-03148,2026-09-15,27000,no
+Similar invoice at a later date,Training Supplier YT,YT-3148-L,2026-09-15,9000,Training Supplier YT,YT-3148-M,2026-09-19,9000,no

@@ -1,0 +1,159 @@
+{
+  "order": [
+    {
+      "id": "P1",
+      "description": "48 mm packing tape - warehouse code PT-48",
+      "quantity": "20",
+      "unit": "cartons",
+      "quote": "P1 | 48 mm packing tape - warehouse code PT-48 | 20 cartons | 12 rolls per carton"
+    },
+    {
+      "id": "P2",
+      "description": "72 mm BOPP tape",
+      "quantity": "100",
+      "unit": "rolls",
+      "quote": "P2 | 72 mm BOPP tape | 100 rolls"
+    },
+    {
+      "id": "P3",
+      "description": "Blue gloves - nitrile, size M",
+      "quantity": "20",
+      "unit": "boxes",
+      "quote": "P3 | Blue gloves - nitrile, size M | 20 boxes"
+    },
+    {
+      "id": "P4",
+      "description": "Blue gloves - latex, size M",
+      "quantity": "20",
+      "unit": "boxes",
+      "quote": "P4 | Blue gloves - latex, size M | 20 boxes"
+    },
+    {
+      "id": "P5",
+      "description": "A4 copy paper",
+      "quantity": "50",
+      "unit": "reams",
+      "quote": "P5 | A4 copy paper | 50 reams"
+    }
+  ],
+  "receipt": [
+    {
+      "id": "G1",
+      "description": "PT-48",
+      "quantity": "18",
+      "unit": "cartons",
+      "quote": "G1 | PT-48 | 18 cartons"
+    },
+    {
+      "id": "G2",
+      "description": "72 mm BOPP tape",
+      "quantity": "100",
+      "unit": "rolls",
+      "quote": "G2 | 72 mm BOPP tape | 100 rolls"
+    },
+    {
+      "id": "G3",
+      "description": "Blue gloves - nitrile, size M",
+      "quantity": "20",
+      "unit": "boxes",
+      "quote": "G3 | Blue gloves - nitrile, size M | 20 boxes"
+    },
+    {
+      "id": "G4",
+      "description": "Blue gloves - latex, size M",
+      "quantity": "20",
+      "unit": "boxes",
+      "quote": "G4 | Blue gloves - latex, size M | 20 boxes"
+    },
+    {
+      "id": "G5",
+      "description": "A4 copy paper",
+      "quantity": "55",
+      "unit": "reams",
+      "quote": "G5 | A4 copy paper | 55 reams"
+    }
+  ],
+  "invoice": [
+    {
+      "id": "I1",
+      "description": "48 mm BOPP tape",
+      "quantity": "240",
+      "unit": "rolls",
+      "quote": "I1 | 48 mm BOPP tape | 240 rolls"
+    },
+    {
+      "id": "I2",
+      "description": "72 mm BOPP tape",
+      "quantity": "100",
+      "unit": "rolls",
+      "quote": "I2 | 72 mm BOPP tape | 100 rolls"
+    },
+    {
+      "id": "I3",
+      "description": "Blue gloves - size M",
+      "quantity": "20",
+      "unit": "boxes",
+      "quote": "I3 | Blue gloves - size M | 20 boxes"
+    },
+    {
+      "id": "I4",
+      "description": "Shipping labels",
+      "quantity": "10",
+      "unit": "packs",
+      "quote": "I4 | Shipping labels | 10 packs"
+    },
+    {
+      "id": "I5",
+      "description": "A4 copy paper",
+      "quantity": "55",
+      "unit": "reams",
+      "quote": "I5 | A4 copy paper | 55 reams"
+    }
+  ],
+  "pack_sizes": [
+    {
+      "order_id": "P1",
+      "quantity": "12",
+      "inner_unit": "rolls",
+      "outer_unit": "carton",
+      "quote": "12 rolls per carton"
+    }
+  ],
+  "links": [
+    {
+      "invoice_id": "I1",
+      "order_id": "P1",
+      "receipt_id": "G1",
+      "status": "matched",
+      "reason": "The purchase order links 48 mm tape to warehouse code PT-48, which appears on the receipt."
+    },
+    {
+      "invoice_id": "I2",
+      "order_id": "P2",
+      "receipt_id": "G2",
+      "status": "matched",
+      "reason": "All three documents describe 72 mm BOPP tape."
+    },
+    {
+      "invoice_id": "I3",
+      "order_id": "",
+      "receipt_id": "",
+      "status": "uncertain",
+      "reason": "The invoice omits the material, and both nitrile and latex gloves could match."
+    },
+    {
+      "invoice_id": "I4",
+      "order_id": "",
+      "receipt_id": "",
+      "status": "unmatched",
+      "reason": "Shipping labels appear only on the supplier invoice."
+    },
+    {
+      "invoice_id": "I5",
+      "order_id": "P5",
+      "receipt_id": "G5",
+      "status": "matched",
+      "reason": "All three documents describe A4 copy paper. The receipt and invoice show the same quantity."
+    }
+  ]
+}
